@@ -1,0 +1,22 @@
+CUSTOMER SUPPORT TICKET
+Ticket ID: CS-2025-001234
+
+Customer Information:
+Name: John Doe
+Email: john.doe@email.com
+Phone: +91-9876543210
+
+Issue Description:
+I recently purchased Sony WH-1000XM4 Wireless Headphones from Amazon, but the product arrived with a defective right earpiece. The audio is distorted and there's a constant buzzing sound.
+
+Product Details:
+- Product: Sony WH-1000XM4 Wireless Headphones
+- Order ID: 123-4567890-1234567
+- Purchase Date: 31 July 2025
+
+Requested Action:
+I would like to request a replacement or refund for this defective product. The issue is affecting my ability to use the headphones as intended.
+
+Priority: High
+Status: Open
+Assigned To: Support Team 

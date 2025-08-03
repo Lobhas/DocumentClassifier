@@ -1,0 +1,15 @@
+[
+  {
+    "file_path": "sample_documents/amazon_invoice.txt",
+    "file_name": "amazon_invoice.txt",
+    "class": "Amazon Invoice",
+    "confidence": 0.8333333333333334,
+    "description": "purchase worth 1,799.00 Rs from Amazon",
+    "key_details": {
+      "Product": null,
+      "Price": "1,799.00",
+      "Date": "31 July 2025",
+      "Vendor": "Amazon"
+    }
+  }
+]

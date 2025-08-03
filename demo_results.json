@@ -1,0 +1,93 @@
+[
+  {
+    "file_path": "sample_documents\\amazon_invoice.txt",
+    "file_name": "amazon_invoice.txt",
+    "class": "Amazon Invoice",
+    "confidence": 0.8333333333333334,
+    "description": "purchase worth 1,799.00 Rs from Amazon",
+    "key_details": {
+      "Product": null,
+      "Price": "1,799.00",
+      "Date": "31 July 2025",
+      "Vendor": "Amazon"
+    }
+  },
+  {
+    "file_path": "sample_documents\\product_manual.txt",
+    "file_name": "product_manual.txt",
+    "class": "Product Manual",
+    "confidence": 0.7142857142857143,
+    "description": "product manual",
+    "key_details": {
+      "Product": null,
+      "Price": null,
+      "Date": null,
+      "Vendor": "water and moisture"
+    }
+  },
+  {
+    "file_path": "sample_documents\\support_ticket.txt",
+    "file_name": "support_ticket.txt",
+    "class": "Customer Support Ticket",
+    "confidence": 0.6666666666666666,
+    "description": "support request",
+    "key_details": {
+      "Product": null,
+      "Price": null,
+      "Date": "31 July 2025",
+      "Vendor": "Amazon"
+    }
+  },
+  {
+    "file_path": "demo_documents\\bank_statement.txt",
+    "file_name": "bank_statement.txt",
+    "class": "Bank Statement",
+    "confidence": 0.6,
+    "description": "bank statement with transactions",
+    "key_details": {
+      "Product": null,
+      "Price": "25,000.00",
+      "Date": "05/07/2025",
+      "Vendor": null
+    }
+  },
+  {
+    "file_path": "demo_documents\\contract.txt",
+    "file_name": "contract.txt",
+    "class": "Contract",
+    "confidence": 0.6,
+    "description": "contract",
+    "key_details": {
+      "Product": null,
+      "Price": "50,000.00",
+      "Date": "31 July 2025",
+      "Vendor": "Tech Solutions"
+    }
+  },
+  {
+    "file_path": "demo_documents\\receipt.txt",
+    "file_name": "receipt.txt",
+    "class": "Receipt",
+    "confidence": 0.2,
+    "description": "receipt worth 250.00 Rs",
+    "key_details": {
+      "Product": null,
+      "Price": "250.00",
+      "Date": "31 July 2025",
+      "Vendor": null
+    }
+  },
+  {
+    "file_path": "demo_documents\\utility_bill.txt",
+    "file_name": "utility_bill.txt",
+    "class": "Utility Bill",
+    "confidence": 0.3333333333333333,
+    "description": "utility bill amounting to 2,400.00 Rs",
+    "key_details": {
+      "Product": null,
+      "Price": "2,400.00",
+      "Date": "31 July 2025",
+      "Vendor": null
+    }
+  }
+]

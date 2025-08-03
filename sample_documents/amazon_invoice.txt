@@ -1,0 +1,18 @@
+AMAZON INDIA
+Invoice
+
+Order ID: 123-4567890-1234567
+Order Date: 31 July 2025
+Delivery Address: 123 Main Street, Mumbai, Maharashtra 400001
+
+Item Details:
+- Product: Sony WH-1000XM4 Wireless Headphones
+- Quantity: 1
+- Price: Rs. 1,799.00
+- Tax: Rs. 179.90
+- Total: Rs. 1,978.90
+
+Payment Method: Credit Card
+Delivery: Standard Delivery (3-5 business days)
+
+Thank you for shopping with Amazon! 

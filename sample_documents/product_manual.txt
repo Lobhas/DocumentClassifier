@@ -1,0 +1,57 @@
+SONY WH-1000XM4 WIRELESS HEADPHONES
+User Manual & Installation Guide
+
+Table of Contents:
+1. Safety Information
+2. Package Contents
+3. Getting Started
+4. Basic Operations
+5. Advanced Features
+6. Troubleshooting
+7. Technical Specifications
+
+1. SAFETY INFORMATION
+- Keep the headphones away from water and moisture
+- Do not disassemble or modify the headphones
+- Avoid using at high volume levels for extended periods
+
+2. PACKAGE CONTENTS
+- Sony WH-1000XM4 Wireless Headphones
+- Carrying case
+- USB-C charging cable
+- Audio cable
+- User manual
+
+3. GETTING STARTED
+Step 1: Charge the headphones using the provided USB-C cable
+Step 2: Power on the headphones by pressing and holding the power button
+Step 3: Pair with your device via Bluetooth
+Step 4: Download the Sony Headphones Connect app for advanced features
+
+4. BASIC OPERATIONS
+- Power On/Off: Press and hold power button
+- Play/Pause: Tap the touch sensor
+- Volume Control: Swipe up/down on touch sensor
+- Next/Previous Track: Swipe left/right on touch sensor
+
+5. ADVANCED FEATURES
+- Noise Cancellation: Adaptive sound control
+- Quick Attention: Cover right earcup to hear ambient sound
+- Speak-to-Chat: Automatically pauses when you speak
+- Multipoint Connection: Connect to multiple devices
+
+6. TROUBLESHOOTING
+Problem: Headphones won't turn on
+Solution: Charge for at least 10 minutes and try again
+
+Problem: Bluetooth connection issues
+Solution: Reset headphones and re-pair with device
+
+7. TECHNICAL SPECIFICATIONS
+- Driver Unit: 40mm dome type
+- Frequency Response: 4Hz-40,000Hz
+- Battery Life: Up to 30 hours
+- Weight: 254g
+- Connectivity: Bluetooth 5.0, NFC
+
+For additional support, visit: www.sony.com/support 

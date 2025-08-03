@@ -1,0 +1,18 @@
+MUMBAI ELECTRICITY BOARD
+Electricity Bill
+
+Consumer Number: ME123456789
+Bill Date: 31 July 2025
+Due Date: 15 August 2025
+
+Meter Reading:
+- Previous Reading: 12,450 kWh
+- Current Reading: 12,850 kWh
+- Units Consumed: 400 kWh
+
+Charges:
+- Energy Charges: Rs. 2,400.00
+- Fixed Charges: Rs. 100.00
+- Total Amount: Rs. 2,500.00
+
+Payment Methods: Online, UPI, Cash
